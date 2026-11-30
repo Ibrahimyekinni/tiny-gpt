@@ -1,0 +1,40 @@
+device=cpu vocab=65 params=0.82M train_chars=1,003,854 val_chars=111,540
+loss at uniform guessing = ln(vocab) = 4.174
+step     0 | train 4.2270 | val 4.2258 | lr 3.00e-05 | 2s
+step   250 | train 2.2825 | val 2.3035 | lr 2.98e-03 | 68s
+step   500 | train 1.9264 | val 2.0327 | lr 2.88e-03 | 134s
+step   750 | train 1.6937 | val 1.8487 | lr 2.68e-03 | 347s
+step  1000 | train 1.5808 | val 1.7550 | lr 2.41e-03 | 412s
+step  1250 | train 1.5101 | val 1.6961 | lr 2.08e-03 | 475s
+step  1500 | train 1.4539 | val 1.6468 | lr 1.72e-03 | 540s
+step  1750 | train 1.4135 | val 1.6119 | lr 1.36e-03 | 606s
+step  2000 | train 1.3795 | val 1.5744 | lr 1.02e-03 | 674s
+step  2250 | train 1.3536 | val 1.5545 | lr 7.22e-04 | 739s
+step  2500 | train 1.3331 | val 1.5497 | lr 4.93e-04 | 803s
+step  2750 | train 1.3182 | val 1.5336 | lr 3.49e-04 | 866s
+step  3000 | train 1.3091 | val 1.5298 | lr 3.00e-04 | 932s
+saved runs/tiny_gpt.pt
+
+--- sample, temperature 0.5, top-k 20 ---
+
+Cannot the death of the life of this own of son,
+And with him so to make him seem to the fair presence
+Of the haste of a king of men and heart
+That will be a fitter for her to take the poison.
+
+MENENIUS:
+The lords of his father, hath been she not blood prove
+The prince of the father world have so mu
+
+--- sample, temperature 1.0, top-k 20 ---
+
+Cannot thee enemEen, laze undeed a proceed tears,
+And indeed with this base nothing courted:
+Speak, coyard there would and has to gone.
+
+MENENIUS:
+This is paint to a varlet to take; fear it is,
+O' their bring owns he hath main'd husbing thee
+Envil thing hath the point flower-h.
+Shall I uncle the tem
+exit 0
